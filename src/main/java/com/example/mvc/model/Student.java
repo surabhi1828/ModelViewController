@@ -1,4 +1,4 @@
-package com.example.studentmanagement.model;
+package com.example.mvc.model;
 
 import jakarta.persistence.*;
 import jakarta.validation.constraints.Email;

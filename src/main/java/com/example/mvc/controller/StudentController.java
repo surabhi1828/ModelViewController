@@ -1,7 +1,7 @@
-package com.example.studentmanagement.controller;
+package com.example.mvc.controller;
 
-import com.example.studentmanagement.model.Student;
-import com.example.studentmanagement.service.StudentService;
+import com.example.mvc.model.Student;
+import com.example.mvc.service.StudentService;
 import jakarta.validation.Valid;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;

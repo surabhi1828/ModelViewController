@@ -1,7 +1,7 @@
-package com.example.studentmanagement.service;
+package com.example.mvc.service;
 
-import com.example.studentmanagement.model.Student;
-import com.example.studentmanagement.repository.StudentRepository;
+import com.example.mvc.model.Student;
+import com.example.mvc.repository.StudentRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 import java.util.List;
